@@ -28,3 +28,7 @@
 		. += emissive_appearance(icon_file, "[icon_state]-emissive", src, alpha = src.alpha, effect_type = EMISSIVE_SPECULAR)
 
 
+/// A vet cone for bad dogs, just like the ones the vet puts on dogs that won't stop licking themselves.
+/obj/item/clothing/head/cone/cone_of_shame
+	name = "cone of shame"
+	desc = "A plastic cone, just like the ones the vet puts on dogs that won't stop licking themselves. You've been a very bad dog."
