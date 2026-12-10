@@ -88,6 +88,20 @@
 	savefile_key = "pregnancy_nausea"
 	default_value = FALSE
 
+/// If enabled, your character is fertile: they can get pregnant and impregnate others. If disabled, they are infertile.
+/datum/preference/toggle/pregnancy/fertile
+	category = PREFERENCE_CATEGORY_SECONDARY_FEATURES
+	savefile_identifier = PREFERENCE_CHARACTER
+	savefile_key = "pregnancy_fertile"
+	default_value = TRUE
+
+/datum/preference/toggle/pregnancy/fertile/apply_to_human(mob/living/carbon/human/target, value, datum/preferences/preferences)
+	if(value)
+		REMOVE_TRAIT(target, TRAIT_INFERTILE, FERTILITY_PREFERENCE_TRAIT)
+	else
+		ADD_TRAIT(target, TRAIT_INFERTILE, FERTILITY_PREFERENCE_TRAIT)
+	return TRUE
+
 /// If enabled, the vagina is a valid organ for insemination
 /datum/preference/toggle/pregnancy/vaginal_insemination
 	category = PREFERENCE_CATEGORY_SECONDARY_FEATURES
