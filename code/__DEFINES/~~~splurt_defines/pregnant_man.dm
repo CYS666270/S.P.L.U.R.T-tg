@@ -34,3 +34,6 @@
 #define PREGNANCY_FLAG_NAUSEA (1 << 2)
 
 #define PREGNANCY_FLAGS_DEFAULT (PREGNANCY_FLAG_BELLY_INFLATION)
+
+/// Trait source used when TRAIT_INFERTILE is applied by the fertility preference or the in-game fertility toggle verb
+#define FERTILITY_PREFERENCE_TRAIT "fertility_preference"
