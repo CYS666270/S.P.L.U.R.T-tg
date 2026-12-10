@@ -47,6 +47,13 @@ export const pregnancy_nausea: FeatureToggle = {
   component: CheckboxInput,
 };
 
+export const pregnancy_fertile: FeatureToggle = {
+  name: 'Pregnancy: Fertile',
+  description:
+    'When toggled, your character is fertile: they can get pregnant and impregnate others. When untoggled, they are infertile.',
+  component: CheckboxInput,
+};
+
 export const pregnancy_insemination_vagina: FeatureToggle = {
   name: 'Pregnancy: Vaginal insemination',
   description:
